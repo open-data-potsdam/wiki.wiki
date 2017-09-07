@@ -43,7 +43,7 @@ die OKF hat [jedeSchule](https://www.jedeSchule.de) gelauncht - die Seite soll D
 
 Unter der Projektseite [hier](https://jedeschule.de/projekte/) - können wir unsere Schulprojekte auch verlinken lassen
 
-**Dump aus dem Protokoll vom 12.06.2016 -> **[Link](/2016-06-12-Treffen-vENF8BGRDR3)
+**Dump aus dem Protokoll vom 12.06.2016 -> **[Link](Treffen-20160612.md)
 
 **5. Open Data und Schulen**
 

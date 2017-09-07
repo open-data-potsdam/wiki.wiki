@@ -2,8 +2,8 @@
 
 **Andere Pads:**
 
-*   [](https://odpdm.hackpad.com/treffen10-5)https://odpdm.hackpad.com/treffen10-5
-*   [trinkwasser](/trinkwasser)
+*   [treffen10-5](Treffen-20160510.md)
+*   [Trinkwasser](Trinkwasser.md)
 
 **Open Data Projekte die wir für Potsdam adaptieren könnten**
 
