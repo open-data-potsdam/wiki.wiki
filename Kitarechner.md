@@ -1,10 +1,10 @@
 # Kitarechner
 
-[](https://kitarechner.oklab-potsdam.de/)https://kitarechner.oklab-potsdam.de/
+https://kitarechner.oklab-potsdam.de/
 
-Lead: [benni](/ep/profile/pEhUPRiM6bi)
+Lead: [benni](https://github.com/calculatinginfinity)
 
-Daten: [](https://www.potsdam.de/sites/default/files/documents/gebuehrensatzung_2016_-_einstellungsfassung.pdf)https://www.potsdam.de/sites/default/files/documents/gebuehrensatzung_2016_-_einstellungsfassung.pdf
+Daten: https://www.potsdam.de/sites/default/files/documents/gebuehrensatzung_2016_-_einstellungsfassung.pdf
 
 offene Fragen:
 
@@ -20,4 +20,4 @@ Hinweise letztes Plenum:
 
 GitHub Link: 
 
-[](https://github.com/open-data-potsdam/kitarechner)https://github.com/open-data-potsdam/kitarechner
+https://github.com/open-data-potsdam/kitarechner
