@@ -1,3 +1,5 @@
-[[Projekte|Projekte]]
+:house: [[Home|Home]]
 
-[[Protokolle unserer Treffen|Treffen]]
+:hammer_and_wrench:  [[Projekte|Projekte]]
+
+:clipboard: [[Protokolle unserer Treffen|Treffen]]
