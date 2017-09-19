@@ -1,0 +1,1 @@
+:earth_africa: [OK Lab Potsdam Website](http://www.oklab-potsdam.de/) • ![Meetup](https://raw.githubusercontent.com/encharm/Font-Awesome-SVG-PNG/master/black/png/24/meetup.png) [Treffen](https://www.meetup.com/de-DE/OK-Lab-Potsdam/) • :octocat: [Code](https://github.com/open-data-potsdam/) • :rocket: [Barcamp](https://potsdam.io/)
